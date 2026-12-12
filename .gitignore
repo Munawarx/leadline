@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.DS_Store
+dist/
+.env
+.env.*
+runs/
+*.local.*
+bench/.cache/
+
+# Real-prompt calibration corpora and per-prompt outputs stay local (private data)
+bench/real-prompts-*.jsonl
+bench/results/calibration-*/calibration-misses.jsonl
+bench/results/calibration-*/calibration-predictions.jsonl
